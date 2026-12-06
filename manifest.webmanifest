@@ -1,0 +1,20 @@
+{
+  "name": "کارپلاس - کارکرد و حسابداری کارگران",
+  "short_name": "کارپلاس",
+  "description": "سامانه هوشمند ثبت کارکرد روزانه، حسابداری، مساعده و لیست وظایف کارگران",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#1e293b",
+  "orientation": "portrait-primary",
+  "dir": "rtl",
+  "lang": "fa",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
